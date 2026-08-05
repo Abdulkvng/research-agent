@@ -59,7 +59,8 @@ This system combines retrieval-augmented generation (RAG) with semantic embeddin
        |   (GPT-4 via OpenAI) |
        +--------------------+
                  |
-   Summary & Full Text
+                 
+        Summary & Full Text
                  |
        +--------------------------+
        |   Recursive Text Splitter |
