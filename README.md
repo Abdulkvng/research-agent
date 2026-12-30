@@ -2,7 +2,7 @@
 
 An AI-powered assistant that extracts, summarizes, stores, and answers questions about content from web articles and academic PDFs using large language models, vector databases, and semantic search.
 
-> Developed by Abdulrahman Sadiq
+> Developed by [Abdulrahman Sadiq](https://kvng.dev/)
 
 ---
 
